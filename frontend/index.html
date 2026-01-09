@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Feed | My Project</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>The Feed</h1>
+    </header>
+
+    <main class="container">
+        
+        <!-- SECTION 1: NEW POST FORM CARD -->
+        <section class="card">
+            <form id="new-post-form">
+                <h2>Create a new post</h2>
+                
+                <div class="form-group">
+                    <label for="author-select">Posting as:</label>
+                    <select id="author-select" required>
+                        <option value="" disabled selected>Select author...</option>
+                        <option value="1">nishot</option>
+                        <!-- Add more authors here if you have them -->
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="title-input">Title:</label>
+                    <input type="text" id="title-input" placeholder="Your post title..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="content-textarea">Content:</label>
+                    <textarea id="content-textarea" rows="5" placeholder="What's on your mind?..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Post</button>
+            </form>
+        </section>
+
+        <!-- SECTION 2: THE FEED CONTAINER -->
+        <section id="posts-container">
+            <p>Loading posts...</p>
+        </section>
+
+    </main>
+
+    <!-- Link our JavaScript file -->
+
+    <script src="script.js" defer></script>
+</body>
+</html>
